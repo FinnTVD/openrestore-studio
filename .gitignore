@@ -1,0 +1,12 @@
+.env
+.DS_Store
+node_modules/
+.next/
+__pycache__/
+*.py[cod]
+.venv/
+data/jobs/*
+!data/jobs/.gitkeep
+models/*
+!models/README.md
+
